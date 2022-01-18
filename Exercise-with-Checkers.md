@@ -1,8 +1,6 @@
-A program that assumes the role of a Checkers player playing against an opponent. Given a current board configuration, use minimax with alpha-beta pruning to determine the next move that will maximize your chance of winning.
-
 Program Specifications
 Input
-Your program should take input from standard input. The first 8 lines of the input describe the current board. We assume players A and B have played for some turns to get to this configuration, and now player A’s turn is up next. For these 8 lines, the ith line contains a string of length 8 specifying the ith row of the board. The first row is the row closest to player B and the eighth row is the one closest to player A. Each character in the string denotes the following:
+The program should take input from standard input. The first 8 lines of the input describe the current board. We assume players A and B have played for some turns to get to this configuration, and now player A’s turn is up next. For these 8 lines, the ith line contains a string of length 8 specifying the ith row of the board. The first row is the row closest to player B and the eighth row is the one closest to player A. Each character in the string denotes the following:
  ‘X’ denotes a light-shaded square and no piece can be placed on it.
  ‘o’ denotes player A’s piece.
  ‘*’ denotes player B’s piece.
@@ -10,7 +8,14 @@ Your program should take input from standard input. The first 8 lines of the inp
  ‘K’ denotes player B’s king piece
  ‘.’ denotes an empty dark square.
 
-
+X*X*X*X*
+*X*X*X*X
+X.X*X.X*
+.X*X.X*X
+XoXoX.X.
+.XoX.XoX
+XoXoXoXo
+oXoXoXoX
 
 
 
