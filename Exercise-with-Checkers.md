@@ -8,22 +8,6 @@ The program should take input from standard input. The first 8 lines of the inpu
  ‘K’ denotes player B’s king piece
  ‘.’ denotes an empty dark square.
 
-X*X*X*X*
-
-*X*X*X*X
-
-X.X*X.X*
-
-.X*X.X*X
-
-XoXoX.X.
-
-.XoX.XoX
-
-XoXoXoXo
-
-oXoXoXoX
-
 
 
 
